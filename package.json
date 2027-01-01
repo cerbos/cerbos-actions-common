@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@types/node": "26.6.11",
-    "glob-bin": "1.1.0",
+    "glob-bin": "2.0.0",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.86.0",
     "oxlint-tsgolint": "^7.0.2003",
